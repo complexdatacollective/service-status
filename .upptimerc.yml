@@ -1,3 +1,11 @@
+# Workflows are maintained in this repository; see docs/upptime-operations.md.
+# Dependency updates are reviewed through Dependabot. Do not run update-template.
+# Avoid repository administration and deletion of incident records.
+skipDescriptionUpdate: true
+skipTopicsUpdate: true
+skipHomepageUpdate: true
+skipDeleteIssues: true
+
 # Change these first
 owner: complexdatacollective # Your GitHub organization or username, where this repository lives
 repo: service-status # The name of this repository
@@ -23,6 +31,7 @@ sites:
 # awake for 5 minutes, so the 5-minute schedule kept it running (and billed)
 # about 40% of the time. Minute 17 rather than 0 because GitHub delays, and
 # sometimes drops, scheduled runs at the top of the hour.
+# Schedule changes must also be made in .github/workflows/*.yml.
 workflowSchedule:
   uptime: "17 * * * *"
 
